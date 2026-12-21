@@ -1,3 +1,7 @@
+  body{
+    margin: 0;
+  }
+  
   a{
         color: #40b349;
         text-decoration: none;
@@ -6,6 +10,17 @@
        h1{
       font-size: 45px;
       text-align: center;
+      border: 1px solid gray;
+      border-bottom: 1px sold gray;
+      margin: 0;
+      padding: 20px;
+    }
+
+    ol{
+      border-right: 1px solid gray;
+      width: 100px;
+      margin: 0;
+      padding: 20px;
     }
 
     .saw{color:gray}
